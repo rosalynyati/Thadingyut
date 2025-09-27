@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+body{
+    background: linear-gradient(180deg,#f7f9fb,#eef4fb);
+}
+.container{
+    margin: 0 auto;
+    max-width: 1200px;
+}
+header, .site-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 12px 4px;
+}
+.brand{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.logo{
+    width: 44px;
+    height: 44px;
+    border-radius: 4px;
+    display: grid;
+    place-items: center;
+    font-weight: 700;
+    color: #fff;
+    background: linear-gradient(180deg, #f7f9fb, #eef4fb);
+    box-shadow: 0 8px 20px rgba(16, 24, 40, 0.88);
+}
+nav, .primary{
+    display: flex;
+    align-items: center;
+}
+nav, .primary a{
+    color: #0b1726;
+    text-decoration: none;
+    font-weight: 670;
+    padding: 8px 18px;
+    border-radius: 8px;
+}
+nav.primary a:hover{
+    background: rgba(11, 23, 38, 0.06);
+}
+.header-cta{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.btn{
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-weight: 700;
+    text-decoration: none;
+    display: inline;
+}
+.btn-outline{
+    border: 1px solid rgba(11, 23, 38, 0.06);
+    background-color: transparent;
+    color: #0b1726;
+}
+.btn-primary{
+    background: linear-gradient(90deg,#2563eb,#002cff);
+    color: #fff;
+}
